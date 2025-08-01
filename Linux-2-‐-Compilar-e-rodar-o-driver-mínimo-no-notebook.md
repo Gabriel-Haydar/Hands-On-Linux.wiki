@@ -1,4 +1,4 @@
-## Meu primeiro passo foi descarregar o driver padrão do ESP32.
+## 2.a. Meu primeiro passo foi descarregar o driver padrão do ESP32.
 
 Para garantir que nosso driver probe.c seja o único a ser carregado, é necessário descarregar o driver padrão do kernel (cp210x) que lida com o ESP32 utilizado. Para fazer isso, utilizei o seguinte comando no terminal:
 
@@ -6,7 +6,7 @@ Para garantir que nosso driver probe.c seja o único a ser carregado, é necess�
 
 Este comando remove o módulo cp210x da memória do kernel, liberando o dispositivo para ser gerenciado pelo nosso novo driver.
 
-## Meu segundo passo foi encontrar os IDs da Smartlamp
+## 2.b. Meu segundo passo foi encontrar os IDs da Smartlamp
 
 Para que o nosso driver probe.c seja capaz de reconhecer a Smartlamp, ele precisa saber o ID do Fornecedor (Vendor ID) e o ID do Produto (Product ID). Esses valores são únicos para cada dispositivo USB. Para encontrá-los, utilizei o comando lsusb.
 
@@ -21,7 +21,7 @@ No entanto, para uma busca mais precisa, utilizei o comando lsusb -v smartlamp. 
 
 A saída desse comando me forneceu os IDs necessários para configurar o driver.
 
-## Meu terceiro passo foi compilar e inserir o módulo no kernel
+## 2.c. Meu terceiro passo foi compilar e inserir o módulo no kernel
 
 Após ajustar o Makefile para compilar o arquivo probe.c, executei o comando make para gerar o módulo do kernel (.ko). O comando é o seguinte:
 
