@@ -39,7 +39,7 @@ Com o módulo carregado, a Smartlamp foi conectada na porta USB do notebook. Par
 ## Integrantes e Contribuições
 
 ### Gabriel Isaac Gonçalves Haydar
-Contribuição: Responsável pela busca pelos IDs, atualização do probe.c, compilação, an e escrita deste relatório.
+Contribuição: Responsável pela busca pelos IDs, atualização do probe.c, compilação, testes e escrita deste relatório.
 
-### Suelen
+### Suelen da Silva Pereira
 Contribuição: Responsável por auxiliar com as mesmas atividades acima, dando ideias, pesquisando comandos e analisando saídas no terminal.
