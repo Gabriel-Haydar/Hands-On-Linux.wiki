@@ -21,7 +21,7 @@ No entanto, para uma busca mais precisa, utilizei o comando lsusb -v smartlamp. 
 
 A saída desse comando me forneceu os IDs necessários para configurar o driver.
 
-### Meu terceiro passo foi compilar e inserir o módulo no kernel
+## Meu terceiro passo foi compilar e inserir o módulo no kernel
 
 Após ajustar o Makefile para compilar o arquivo probe.c, executei o comando make para gerar o módulo do kernel (.ko). O comando é o seguinte:
 
