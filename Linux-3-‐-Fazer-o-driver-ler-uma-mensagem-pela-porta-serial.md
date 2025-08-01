@@ -1,3 +1,4 @@
-Tarefa 1 - montar o smartlamp
-Tarefa 2 - ter o driver mínimo rodando
-Tarefa 2.1 - Altere o firmware do smartlamp
+Descreva a sua implementação.
+Descreva as dificuldades para tratar com o buffer e string em baixo nivel.
+
+Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
