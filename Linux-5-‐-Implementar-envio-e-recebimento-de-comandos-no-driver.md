@@ -64,5 +64,7 @@ ret = usb_bulk_msg(
 
 1. Thiago Vítor Gomes Pereira: Escrita do código e relátorio
 2. Suelen Pereira: Sugestões do código 
-
-[Vídeo](https://drive.google.com/file/d/1BUiiGKDhpMQkNY2AXgcD7PlQTC0fNj6O/view?usp=drive_link)
+<video width="320" height="240" controls>
+  <source src="https://drive.google.com/file/d/1BUiiGKDhpMQkNY2AXgcD7PlQTC0fNj6O/view?usp=drive_link" type="video/mp4">
+  Seu navegador não suporta o elemento de vídeo.
+</video>
