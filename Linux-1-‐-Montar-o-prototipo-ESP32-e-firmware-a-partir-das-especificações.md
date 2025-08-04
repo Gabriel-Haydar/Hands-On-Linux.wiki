@@ -27,3 +27,6 @@ Alunos responsáveis pela task: George D’Paula, Matheus Andrade e Thiago Vitor
 Todos os responsáveis pela task desenvolveram a implementação do circuito.<br>
 A lógica do código utilizado na task foi desenvolvida principalmente por George, com alterações, revisão e melhorias feitas por Matheus e Thiago.<br>
 Todos os responsáveis pela task contribuíram com debate de ideais e pesquisa para desenvolver o que estava sendo solicitado na especificação da task.
+![WhatsApp Image 2025-08-04 at 15 37 21](https://github.com/user-attachments/assets/98d5f168-a7d1-4e62-b0a1-05da68d9bac1)
+![WhatsApp Image 2025-07-29 at 18 36 43](https://github.com/user-attachments/assets/db756790-9500-419a-9fec-dc9b56fff25d)
+![prototipo-image1](https://github.com/user-attachments/assets/467bad9f-24cf-4197-9fcb-fa590e74f0ff)
