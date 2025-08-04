@@ -62,4 +62,7 @@ ret = usb_bulk_msg(
 - `1000`: timeout em milissegundos.
 ```
 
+1. Thiago Vítor Gomes Pereira: Escrita do código e relátorio
+2. Suelen Pereira: Sugestões do código 
+
 [Vídeo](https://drive.google.com/file/d/1BUiiGKDhpMQkNY2AXgcD7PlQTC0fNj6O/view?usp=drive_link)
