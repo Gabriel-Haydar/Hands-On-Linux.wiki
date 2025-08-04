@@ -1,5 +1,29 @@
-Descrever o esquema de montagem indicando os pinos usados e fotos da montagem e interação com o monitor serial
-Descrever possiveis duvidas e soluções da atividade
-Enumere os alunos responsáveis por essa task e as principais contribuições de cada um (contribuição pode ser codigo escrito, ideias, sugestões ou qualquer coisa que contribuiu para a realização da task)
+Componentes utilizados:<br>
+Placa de desenvolvimento ESP32<br>
+1 LED da cor verde<br>
+1 sensor LDR<br>
+1 resistor de 220 ohm (para o LED)<br>
+1 resistor de 10k ohm (para o LDR)<br>
+Protoboard<br>
+Fios Jumper<br>
 
-> sudo modprobe cp210x
+Esquema de montagem:
+
+1 - Circuito do LED<br>
+A perna mais longa do LED (Anodo, lado positivo) é conectada a uma das extremidades do resistor de 220 ohm.<br>
+A outra extremidade do resistor de 220 ohm é conectada ao pino GPIO 22 da placa ESP32.<br>
+A perna mais curta do LED (Catodo, lado negativo) é conectada diretamente a um pino GND (Terra) da placa ESP32.<br>
+
+2 - Circuito do LDR<br>
+Para que o ESP32 possa ler a variação de intensidade de luz, o circuito do sensor LDR é montado junto com um circuito divisor de tensão e um resistor fixo.<br>
+Uma perna do LDR é conectada ao pino de alimentação 3.3V da placa ESP32.<br>
+A outra perna do LDR é conectada a duas coisas simultaneamente:<br>
+Ao pino de entrada analógica GPIO 34 da placa ESP32.<br>
+A uma das extremidades do resistor de 10k ohm.<br>
+A outra extremidade do resistor de 10k ohm é conectada a um pino GND (Terra) da placa ESP32.<br>
+
+Alunos responsáveis pela task: George D’Paula, Matheus Andrade e Thiago Vitor.<br>
+
+Todos os responsáveis pela task desenvolveram a implementação do circuito.<br>
+A lógica do código utilizado na task foi desenvolvida principalmente por George, com alterações, revisão e melhorias feitas por Matheus e Thiago.<br>
+Todos os responsáveis pela task contribuíram com debate de ideais e pesquisa para desenvolver o que estava sendo solicitado na especificação da task.
