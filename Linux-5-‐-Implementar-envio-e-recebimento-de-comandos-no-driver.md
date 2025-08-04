@@ -17,7 +17,7 @@ A `usb_bulk_msg` é responsável pela transferência de dados via comunicação 
 
 ### 1. Envio de comandos
 
-Quando uma ação é executada nos arquivos do dispositivo em `/sys/kernel/smartlamp/` — por exemplo, escrever um valor para o LED — o driver formata o comando em texto e envia ao ESP32 via bulk transfer:
+Quando uma ação é executada nos arquivos do dispositivo em `/sys/kernel/smartlamp/`, por exemplo, escrever um valor para o LED, então o driver formata o comando em texto e envia ao ESP32 via bulk transfer:
 
 ```c
 ret = usb_bulk_msg(
@@ -62,3 +62,4 @@ ret = usb_bulk_msg(
 - `1000`: timeout em milissegundos.
 ```
 
+[Vídeo](https://drive.google.com/file/d/1BUiiGKDhpMQkNY2AXgcD7PlQTC0fNj6O/view?usp=drive_link)
