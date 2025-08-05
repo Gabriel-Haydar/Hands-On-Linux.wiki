@@ -1,9 +1,9 @@
 **# Descreva brevemente o que é o sysfs:**
 
 O sysfs permite que o usuário se comunique com dispositivos como o SmartLamp por meio de arquivos.
-Com o driver, o sistema cria dois arquivos (led e ldr) que você pode acessar pelo terminal.
-Usando cat, você lê os valores atuais (ex: da luz ambiente).
-Usando echo, você pode enviar comandos (ex: ligar o LED).
+Com o driver, o sistema cria dois arquivos (led e ldr) que podem ser acessados pelo terminal.
+Usando cat, é lido os valores atuais (ex: da luz ambiente).
+Usando echo, o usuário pode enviar comandos (ex: ligar o LED).
 O driver também mostra mensagens quando o dispositivo é conectado ou removido da USB.
 
 **# Descreva os atributos da struct kobj_attribute :**
